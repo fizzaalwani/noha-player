@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noha Player</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="audioId">
+        <source src="assets/zinda-rahe-hussain-tera-gham.mp3" type="audio/mp3">
+    </audio>
+    
+    <div class="main">
+        <div class="player_box">
+
+         <div class="image">
+            <img src="" alt="">
+         </div>
+
+        <div class="icons">
+            <div class="left">
+                <div class="left-arrow"><i class="fa-solid fa-circle-chevron-left"></i></div>
+                <div class="right-arrow"><i class="fa-solid fa-circle-chevron-right"></i></div>
+                <div class="volume-controls">
+                    <button id="mute-toggle"><i class="fa-solid fa-volume-high"></i></button>
+                    <input type="range" id="volume-slider" min="0" max="1" step="0.01" value="1">
+                    
+                </div>
+            </div>
+
+            <div class="right"><i class="fa-solid fa-circle-play"></i></div>
+        </div>
+
+        <div class="noha-info">
+            <p id="noha-khuwan">Nadeem Sarwar</p>
+            <p id="noha-name">Zinda Rahe Hussain Tera gham</p>
+        </div>
+
+        <div class="progress-bar-container">
+            <input type="range" id="progress-bar" value="0" min="0" step="1">
+        </div>
+        
+        </div>
+    </div>
+     
+
+
+    <script src="script.js"></script>
+</body>
+</html>
